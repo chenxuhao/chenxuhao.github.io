@@ -2,7 +2,7 @@
 <head>
   <meta charset="utf-8">
 
-  <title>Graph AI</title>
+  <title>Student Research Opportunities</title>
   <link href="https://fonts.googleapis.com/css?family=Lato|Open+Sans" rel="stylesheet">
 <style>
 body {
@@ -74,7 +74,7 @@ Contact: <a href="https://chenxuhao.github.io/">Xuhao Chen</a> <br/>
 </center>
 
 <p>
-  We are looking for grad & undergrad students to join our lab.
+  We are looking for graduate and undergraduate students to join our lab.
   Feel free to reach out if you are interested in ML systems, computer architecture, parallel computing and/or databases.
 
   Our projects have the potential to become MEng thesis work. We have <a href="https://www.eecs.mit.edu/home/eecs-alliance/6a/">6-A program</a> opportunities available.
@@ -98,7 +98,7 @@ Contact: <a href="https://chenxuhao.github.io/">Xuhao Chen</a> <br/>
 <p> Where to find state-of-the-art papers? Top-tier conferences 
 <a href="https://iscaconf.org/">[ISCA]</a>,
 <a href="https://www.vldb.org/">[VLDB]</a>,
-<a href="https://sigmod.org/">[SIGMOD]</a>
+<a href="https://sigmod.org/">[SIGMOD]</a>,
 <a href="https://www.asplos-conference.org/">[ASPLOS]</a>,
 <a href="https://www.usenix.org/conferences">[OSDI, SOSP]</a>,
 <a href="https://supercomputing.org/">[SC]</a>,
@@ -114,16 +114,16 @@ Below are some ongoing research projects.
 <h2> Scalable Vector Database [<a href="https://elx.mit.edu/experience/c67c0e7e-34ef-4de9-a95f-05e92e5c88d3">Elx Link</a>]</h2>
 
   <p>
-    Recent advances in deep learning models map almost all types of data (e.g., images, videos, documents) into high-dimension vectors.
+    Recent advances in deep learning models map almost all types of data (e.g., images, videos, documents) into high-dimensional vectors.
     Queries on high-dimensional vectors enable complex semantic-analysis that was previously difficult if not impossible,
-    thus they become the cornerstone for many important online services like search, eCommerce, and recommendation systems.
+    and have thus become the cornerstone for many important online services like search, eCommerce, and recommendation systems.
   </p>
   <p>
     <img src="images/vector-database.png" alt="Vector Database" style="width:570px;height:300px;">
   </p>
 
   <p>
-    In this project we aim to build a massive-scale <strong>Vector Database</strong> on the multi-CPU and multi-GPU platform.
+    In this project we aim to build a massive-scale <strong>Vector Database</strong> on multi-CPU and multi-GPU platforms.
     In a Vector Database, the major operation is to search the k closest vectors to a given query vector,
     known as k-Nearest-Neighbor (kNN) search. Due to massive data scale, Approximate Nearest-Neighbor (ANN) search is used in practice instead.
     One of the most promising ANN approaches is the graph-based approach, which first constructs a proximity graph on the dataset,
@@ -144,9 +144,7 @@ Below are some ongoing research projects.
 
   <p> <strong>References</strong> </p>
   <ol>
-    <li>  <a href="https://arxiv.org/pdf/2308.15136.pdf">CAGRA</a>, ICDE 2024 </li>
-    <li>  <a href="https://arxiv.org/pdf/1702.08734.pdf ">Billion-scale similarity search with GPUs</a>  </li>
-    <li>  <a href="https://arxiv.org/ftp/arxiv/papers/1603/1603.09320.pdf">HNSW</a>  </li>
+    <li>  <a href="docs/vldb-2026.pdf">Harmonizing Efficiency and Accuracy in Filtered Vector Search</a> (BigFANN). VLDB 2026 [<a href="https://github.com/zhouzixiang2004/BigFANN">Code</a>] </li>
     <li>  <a href="https://proceedings.neurips.cc/paper_files/paper/2019/file/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Paper.pdf">DiskANN</a>
          [<a href="https://www.microsoft.com/en-us/research/video/research-talk-approximate-nearest-neighbor-search-systems-at-scale/">Video</a>]
          [<a href="https://cvpr.thecvf.com/media/cvpr-2023/Slides/18545_SzZdLZD.pdf">Slides</a>]
@@ -170,7 +168,7 @@ Below are some ongoing research projects.
     <p>
       Zero-knowledge proof (ZKP) is a cryptographic method of proving the validity of a statement without revealing anything other than the validity of the statement itself.
       This “zero-knowledge” property is attractive for many privacy-preserving applications, such as blockchain and cryptocurrency systems.
-      Despite its great potential, ZKP is notoriously compute intensive, which hampers its real-world adoption.
+      Despite its great potential, ZKP is notoriously compute-intensive, which hampers its real-world adoption.
       Recent advances in cryptography, known as zk-SNARK, have brought ZKP closer to practical use.
       Although zk-SNARK enables fast verification of the proof, proof generation in ZKP is still quite expensive and slow.
     </p>
@@ -181,7 +179,7 @@ Below are some ongoing research projects.
     <p>
       In this project, we will explore ZKP acceleration by using algorithm innovations, software performance engineering, and parallel hardware like GPU, FPGA or even ASIC.
       We aim to investigate and implement efficient algorithms for accelerating elliptic curve computation.
-      We will also explore acceleration opportunities for the major operations, e.g., finite field arithmetic, Multi-scalar Multiplication (MSM) and Number-theoretic transformations (NTT).
+      We will also explore acceleration opportunities for the major operations, e.g., finite field arithmetic, Multi-scalar Multiplication (MSM) and Number-Theoretic Transform (NTT).
     </p>
 
     <p>
@@ -196,9 +194,7 @@ Below are some ongoing research projects.
 
     <p> <strong>References</strong> </p>
     <ol>
-      <li> <a href="docs/MIT_MEng_Thesis_2025-Chengyuan-Ma.pdf">Efficient Verifiable Computation Made Easy</a>. MEng Thesis </li>
-      <li> <a href="https://people.csail.mit.edu/devadas/pubs/micro24_nocap.pdf">Accelerating Zero-Knowledge Proofs Through Hardware-Algorithm Co-Design</a>. MICRO 2024 </li>
-      <li> <a href="https://doi.org/10.1145/3575693.3575711">GZKP</a>. ASPLOS 2023.  </li>
+      <li> <a href="https://github.com/bass-research-group/zera-compiler/">Scalable Zero-knowledge Proof Made Easy</a> (Zera). HPCA 2027 </li>
     </ol>
 
 <!--
@@ -275,8 +271,7 @@ Below are some ongoing research projects.
       <p> <strong>References</strong> </p>
 
 <ol>
-  <li> <a href="docs/MIT-PhD-Thesis-Tianhao-Huang.pdf">Efficient Systems for Large-Scale Graph Representation Learning</a>. PhD Thesis </li>
-  <li> <a href="https://dl.acm.org/doi/pdf/10.1145/3600006.3613168">gSampler</a>. SOSP 2023 [<a href="https://github.com/gsampler9/gSampler">Code</a>] </li>
+  <li> <a href="docs/vldb-2025.pdf">Accurate and Fast Approximate Graph Pattern Mining at Scale</a> (ScaleMine). VLDB 2025 [<a href="https://github.com/AnnaAD/scale-gpm">Code</a>] </li>
 </ol>
 
 <!--
@@ -288,8 +283,8 @@ Below are some ongoing research projects.
 <h2> AI/ML for Performance Engineering [<a href="https://elx.mit.edu/experience/e773c545-183f-4d4a-8c2b-06c56efb9e0f">Elx Link</a>] </h2>
   <p>
     Generative AI, such as Large Language Models (LLMs), has been successfully used to generate
-    computer programs, a.k.a code generation. However, its model performance degrades substantially
-    when asked to do code optimization a.k.a. software performance engineering (SPE), i.e., generate
+    computer programs, a.k.a. code generation. However, their performance degrades substantially
+    when asked to do code optimization, a.k.a. software performance engineering (SPE), i.e., generate
     not just correct but fast code.
   </p>
       <p>
@@ -297,15 +292,17 @@ Below are some ongoing research projects.
       </p>
   <p>
     This project aims to leverage the capabilities of LLMs to revolutionize the area of automatic code optimization.
-    We focus on transforming existing sequential code into high-performance, parallelized code, optimized for specific parallel hardware.
+    We build LLM-based agents that optimize real-world code, from transforming sequential code into high-performance parallel code
+    for specific hardware, to profiler-guided optimization of entire code repositories.
   </p>
 <p>
   Qualifications:
 
   <ul>
     <li>Strong programming skills in Python and C/C++ language</li>
-    <li>Background and prior experience with design and analysis of algorithms (e.g., 6.046)</li>
-    <li>Familiarity with LLMs such as ChatGPT and Code Llama</li>
+    <li>Experience with design and analysis of algorithms, e.g., <a href="https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/">MIT 6.1220 (previously 6.046)</a></li>
+    <li>Experience with performance engineering is a plus, e.g., <a href="https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/">MIT 6.1060 (previously 6.172)</a></li>
+    <li>Familiarity with LLMs and LLM-based coding agents</li>
   </ul>
 </p>
 
@@ -313,7 +310,7 @@ Below are some ongoing research projects.
 
 <ol>
   <li> <a href="https://arxiv.org/abs/2505.23946">Lessons Learned: A Multi-Agent Framework for Code LLMs to Learn and Improve</a>. NeurIPS 2025 </li>
-  <li> <a href="https://pie4perf.com/">Learning Performance Improving Code Edits</a>. ICLR 2024 </li>
+  <li> <a href="https://arxiv.org/abs/2607.19653">PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization</a>. ICSE 2027 [<a href="https://github.com/MITIBM-FastCoder/PerfAgent">Code</a>] </li>
 </ol>
 
 <!--
